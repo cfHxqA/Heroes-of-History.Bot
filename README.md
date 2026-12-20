@@ -22,13 +22,7 @@ The bot automatically detects available production types, collects completed pro
 
 ## 📌 Project Status
 
-**Beta – Fully Functional – Discontinued**
-
 The bot is fully functional and implements all of its intended features.
-
-Development has been discontinued, and no further updates or new features are planned. The project remains in its original beta state and will not receive additional maintenance or improvements.
-
-The existing version is provided as-is.
 
 ## 🛠️ Requirements
 
@@ -40,7 +34,3 @@ The existing version is provided as-is.
 This is an unofficial community project and is not affiliated with, endorsed by, or associated with InnoGames or Heroes of History.
 
 Use at your own discretion. Changes to the game's interface or internal mechanics may affect the bot's functionality.
-
----
-
-**Project status:** Archived / No longer maintained.
