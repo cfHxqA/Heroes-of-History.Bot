@@ -1,5 +1,3 @@
-# Heroes of History
-
 A Tampermonkey userscript for **[Heroes of History](https://www.heroesgame.com/)** that automates the management of in-game productions directly through the browser interface.
 
 The bot automatically detects available production types, collects completed productions, and starts new ones without requiring manual interaction.
